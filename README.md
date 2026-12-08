@@ -12,13 +12,13 @@ In thought-sampling experiments, participants report their current thought in a 
 
 | Notebook | Report | Runs on public material? |
 |---|---|---|
-| `01_fasttext_item_level_tests.ipynb` | §4.1, Figures 1–4 | Yes, with the invented items in `data/example_items.json` |
+| `01_fasttext_item_level_tests.ipynb` | §4.1, Figures 1–4 | Yes, with synthetic data in `data/example_items.json` |
 | `02_biencoders_vs_fasttext.ipynb` | §4.2, Figures 5A, 6A | No: needs the experimental data |
 | `03_e5_with_context.ipynb` | §4.2, Figures 5B, 6B | No: needs the experimental data and the outputs of 02 |
 | `04_clean_synthetic_six_signals.ipynb` | §4.3.1 (clean single-word set), Figure 7 | Yes |
 | `05_synthetic_boundaries_bert.ipynb` | §4.3.1, Tables 1–3 | Yes |
 | `06_synthetic_boundaries_qwen.ipynb` | §4.3.1, Tables 4–9 | Yes |
-| `07_experimental_clusters.ipynb` | §4.3.2, Table 10, Figure 8 | Yes, with the invented series in `data/example_participants/` |
+| `07_experimental_clusters.ipynb` | §4.3.2, Table 10, Figure 8 | Yes, with synthetic data in `data/example_participants/` |
 
 Modules:
 - `qwen_models.py`: word-level surprisal and hidden states from a causal LM (notebooks 06, 07).
