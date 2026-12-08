@@ -8,8 +8,6 @@ In thought-sampling experiments, participants report their current thought in a 
 - **Bi-encoder sentence embeddings** (MiniLM, MPNet, E5): agreement with FastText's consecutive distances, with and without preceding context.
 - **Language-model surprisal** (causal: Qwen; masked: BERT): detection of theme boundaries in synthetic series, and of participant-defined cluster transitions in the experimental series.
 
-> This version includes corrections made after the report (see [Corrections](#corrections)). Numbers obtained with it differ from those in the report.
-
 ## Contents
 
 | Notebook | Report | Runs on public material? |
@@ -52,55 +50,6 @@ The experimental data (verbal reports from a thought-sampling experiment) are no
 - Notebook 07 reads one CSV per participant; notebooks 02–03 read one folder per participant. Formats are described in `data/README.md`.
 - The items tested in sections 1, 2, 3 and 6 of notebook 01 were reported by participants. The notebook reads them from a JSON file (`ITEMS_PATH`); `data/example_items.json` has the same structure with invented items.
 - Outputs (pickles, arrays, heatmaps) are written to `outputs/`, which is git-ignored.
-
-## Corrections
-
-Changes made after the report. They change the results.
-
-**Bugs**
-1. **Causal-LM surprisal was shifted by one token** (`qwen_models.QWEN`, `compute_text_surprisal` in notebook 04).
-   - Before: each word received the surprisal of its tokens 2..n plus the first token of the next word. For a one-token word, that is the next word's surprisal.
-   - Now: the model's start token is prepended to every series, and each word gets the surprisal of exactly its own tokens. The first word is conditioned on the start token.
-   - `QWEN` also forces right padding, passes the attention mask, and no longer mixes CPU and GPU tensors.
-   - In notebook 04, the mean over tokens is divided by the same token count as the sum. Before, it used the token count of the word without its leading space.
-2. **Boundary panels of the plots** (`full_visual_analysis`, notebooks 04–06).
-   - Distance signals have one value per step. Their boundary index is now the step that arrives at the new theme, in the violin, Δ, ROC and effect-size panels; before, these panels marked the step after it.
-   - In the sequence profile, surprisal curves were drawn one position too far to the right.
-3. **Permutation test of Table 10** (`evaluate_cluster_signal`, notebook 07). It now permutes the labels once per draw and is two-sided, like the t and Mann–Whitney tests. Before, it drew two independent permutations and was one-sided.
-4. **BERT on the first word** (notebook 04): the masked input no longer contains the masked word itself.
-5. **Multi-word items in notebook 04.** Boundaries are counted in words, so `generate_sequences` now rejects multi-word items instead of producing shifted boundaries.
-6. **Participant loader** (notebooks 02–03).
-   - The participant number now comes from the folder name, not from fixed characters of the path.
-   - Files are looked up by participant number, not by list position.
-   - The 14 participants who did not follow the instructions are excluded (`EXCLUDED`), as in the report. Before, the first 48 files were used.
-7. **Notebook 07 data handling.**
-   - Malformed CSV rows are reported (`on_bad_lines="warn"`); before, they were skipped silently.
-   - A file that cannot be read stops the run instead of being skipped.
-   - Qwen embeddings are kept one row per word; before, all-NaN rows were dropped, which could misalign words and embeddings.
-
-**Code aligned with the report text**
-- FastText inputs have articles, linking words and elided *d'/l'/n'* removed before averaging the word vectors (notebooks 04–07; `text_preprocessing.py`).
-- Notebook 06 uses `Qwen/Qwen2.5-0.5B`, the model named in the captions of Tables 4–9.
-- Notebook 04 shuffles words within themes as well as the order of themes.
-- Notebook 03 computes both E5 context variants (`E5_CONTEXT_MODE`). The BERT context variant, not in the report, is optional (`RUN_BERT_VARIANT`).
-- Notebook 07: the layer band of Figure 8 is a setting (`LAYER_BAND`).
-
-**Still different from the report**
-- Notebook 04 keeps the models of the original run, `Qwen/Qwen2-0.5B` and `bert-base-multilingual-uncased`.
-- The FastText reference of notebooks 02–03 and the tests of notebook 01 are unchanged. Notebook 01 tests the preprocessing options themselves.
-- The local baseline window is 9 items in notebook 04 and 3 in notebooks 05–06.
-
-## How the code was checked
-
-- **Small local models.** Each correction has a test run with small local stand-in models. The same tests fail on the code used for the report.
-  - Per-word surprisal equals an independent computation, alone or in a padded batch.
-  - Embeddings match each word's tokens.
-  - The permutation p-values agree with `scipy.stats.permutation_test`.
-  - Plot boundaries fall on the boundary words for both signal types.
-  - The loader maps participant numbers correctly for any path length.
-- **Unchanged functions.** All functions other than the corrected ones are unchanged, as an AST comparison confirms.
-- **Notebooks and imports.** All seven notebooks run top to bottom with the stand-in models and the example data, and two runs with `SEED = 0` give identical tables. All imports resolve in a fresh environment built from `requirements.txt`.
-- **Not done here:** runs with the real models or the real data. Numbers for the report's tables have to be recomputed.
 
 ## References
 
