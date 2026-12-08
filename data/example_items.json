@@ -1,0 +1,394 @@
+{
+ "mot_composes_original": {
+  "arc en ciel": [
+   "pluie",
+   "couleurs",
+   "lumiere",
+   "ciel",
+   "soleil",
+   "spectre",
+   "nuage",
+   "prisme"
+  ],
+  "pomme de terre": [
+   "legume",
+   "frite",
+   "puree",
+   "tubercule",
+   "cuisine",
+   "patate",
+   "champ",
+   "recolte"
+  ],
+  "boite aux lettres": [
+   "courrier",
+   "facteur",
+   "enveloppe",
+   "lettre",
+   "colis",
+   "adresse",
+   "timbre",
+   "poste"
+  ],
+  "fer à repasser": [
+   "linge",
+   "vapeur",
+   "chemise",
+   "pli",
+   "chaleur",
+   "tissu",
+   "planche",
+   "menage"
+  ],
+  "chemin de fer": [
+   "train",
+   "rail",
+   "gare",
+   "locomotive",
+   "voie",
+   "wagon",
+   "transport",
+   "ligne"
+  ],
+  "pot de fleurs": [
+   "plante",
+   "terre",
+   "jardin",
+   "arrosage",
+   "balcon",
+   "racine",
+   "terreau",
+   "fleur"
+  ]
+ },
+ "mot_composes": {
+  "l'arc en ciel": [
+   "pluie",
+   "couleurs",
+   "lumiere",
+   "ciel",
+   "soleil",
+   "spectre",
+   "nuage",
+   "prisme"
+  ],
+  "la pomme de terre": [
+   "legume",
+   "frite",
+   "puree",
+   "tubercule",
+   "cuisine",
+   "patate",
+   "champ",
+   "recolte"
+  ],
+  "la boite aux lettres": [
+   "courrier",
+   "facteur",
+   "enveloppe",
+   "lettre",
+   "colis",
+   "adresse",
+   "timbre",
+   "poste"
+  ],
+  "le fer à repasser": [
+   "linge",
+   "vapeur",
+   "chemise",
+   "pli",
+   "chaleur",
+   "tissu",
+   "planche",
+   "menage"
+  ],
+  "le chemin de fer": [
+   "train",
+   "rail",
+   "gare",
+   "locomotive",
+   "voie",
+   "wagon",
+   "transport",
+   "ligne"
+  ],
+  "le pot de fleurs": [
+   "plante",
+   "terre",
+   "jardin",
+   "arrosage",
+   "balcon",
+   "racine",
+   "terreau",
+   "fleur"
+  ]
+ },
+ "acronym_dataset": {
+  "JO": [
+   "sport",
+   "medaille",
+   "athlete",
+   "competition",
+   "olympique",
+   "stade",
+   "record",
+   "podium"
+  ],
+  "PDG": [
+   "entreprise",
+   "direction",
+   "patron",
+   "conseil",
+   "actionnaire",
+   "societe",
+   "decision",
+   "salaire"
+  ],
+  "SDF": [
+   "rue",
+   "logement",
+   "pauvrete",
+   "abri",
+   "precarite",
+   "hebergement",
+   "aide",
+   "social"
+  ],
+  "VTT": [
+   "velo",
+   "montagne",
+   "sentier",
+   "pedale",
+   "descente",
+   "boue",
+   "sport",
+   "roue"
+  ]
+ },
+ "full_forms_dict": {
+  "JO": "jeux olympiques",
+  "PDG": "président directeur général",
+  "SDF": "sans domicile fixe",
+  "VTT": "vélo tout terrain"
+ },
+ "countries": [
+  "portugal",
+  "norvège",
+  "pérou"
+ ],
+ "places": [
+  "lyon",
+  "venise",
+  "sahara"
+ ],
+ "brands": [
+  "peugeot",
+  "lego"
+ ],
+ "personnalitees": [
+  "victor hugo",
+  "louis pasteur"
+ ],
+ "fictions": [
+  "sherlock holmes",
+  "pinocchio"
+ ],
+ "noms_perso": [
+  "prénom_a",
+  "prénom_b"
+ ],
+ "dataset": {
+  "portugal": [
+   "lisbonne",
+   "porto",
+   "fado",
+   "ocean",
+   "europe",
+   "morue",
+   "azulejos",
+   "plage"
+  ],
+  "norvège": [
+   "oslo",
+   "fjord",
+   "nord",
+   "froid",
+   "aurore",
+   "scandinavie",
+   "petrole",
+   "montagne"
+  ],
+  "pérou": [
+   "lima",
+   "andes",
+   "inca",
+   "lama",
+   "machu picchu",
+   "amerique",
+   "montagne",
+   "quechua"
+  ],
+  "lyon": [
+   "rhone",
+   "saone",
+   "gastronomie",
+   "ville",
+   "france",
+   "bouchon",
+   "lumiere",
+   "fourviere"
+  ],
+  "venise": [
+   "italie",
+   "gondole",
+   "canal",
+   "lagune",
+   "carnaval",
+   "pont",
+   "ville",
+   "masque"
+  ],
+  "sahara": [
+   "desert",
+   "sable",
+   "dune",
+   "chameau",
+   "afrique",
+   "chaleur",
+   "oasis",
+   "nomade"
+  ],
+  "peugeot": [
+   "voiture",
+   "automobile",
+   "lion",
+   "marque",
+   "moteur",
+   "france",
+   "conduite",
+   "garage"
+  ],
+  "lego": [
+   "brique",
+   "jouet",
+   "construction",
+   "enfant",
+   "plastique",
+   "jeu",
+   "danemark",
+   "assemblage"
+  ],
+  "victor hugo": [
+   "ecrivain",
+   "poete",
+   "miserables",
+   "roman",
+   "litterature",
+   "paris",
+   "exil",
+   "notre-dame"
+  ],
+  "louis pasteur": [
+   "vaccin",
+   "microbe",
+   "rage",
+   "science",
+   "chimie",
+   "biologie",
+   "pasteurisation",
+   "institut"
+  ],
+  "sherlock holmes": [
+   "detective",
+   "enquete",
+   "londres",
+   "loupe",
+   "watson",
+   "roman",
+   "mystere",
+   "deduction"
+  ],
+  "pinocchio": [
+   "marionnette",
+   "mensonge",
+   "nez",
+   "bois",
+   "conte",
+   "italie",
+   "gepetto",
+   "enfant"
+  ]
+ },
+ "categorize_names_lists": {
+  "country": [
+   "portugal",
+   "norvège",
+   "pérou"
+  ],
+  "place": [
+   "lyon",
+   "venise",
+   "sahara"
+  ],
+  "brand": [
+   "peugeot",
+   "lego"
+  ],
+  "personality": [
+   "victor hugo",
+   "louis pasteur"
+  ],
+  "fiction": [
+   "sherlock holmes",
+   "pinocchio"
+  ]
+ },
+ "data": {
+  "weekend": [
+   "samedi",
+   "dimanche",
+   "repos",
+   "sortie",
+   "vacances",
+   "famille",
+   "loisir",
+   "detente"
+  ],
+  "parking": [
+   "voiture",
+   "stationnement",
+   "place",
+   "garer",
+   "ticket",
+   "souterrain",
+   "ville",
+   "parcmetre"
+  ],
+  "smartphone": [
+   "telephone",
+   "ecran",
+   "application",
+   "appel",
+   "message",
+   "tactile",
+   "batterie",
+   "mobile"
+  ],
+  "best-seller": [
+   "livre",
+   "vente",
+   "succes",
+   "roman",
+   "librairie",
+   "lecteur",
+   "edition",
+   "auteur"
+  ]
+ },
+ "french_equivalents": {
+  "weekend": "fin de semaine",
+  "parking": "stationnement",
+  "smartphone": "téléphone intelligent",
+  "best-seller": "succès de librairie"
+ }
+}

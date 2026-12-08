@@ -1,0 +1,62 @@
+Participant,Serie_Index,Timing_mot,Transcription_Corrigee_Main,Clusters
+103,Entrainement,20.83,mouette,
+103,Entrainement,40.11,marée,
+103,Entrainement,54.8,ballon,
+103,Entrainement,69.95,dossier,
+103,1,18.83,écureuil,
+103,1,37.66,feuille,Groupe 1
+103,1,52.75,arbre,Groupe 1
+103,1,67.07,sentier,Groupe 1
+103,1,79.78,sable,Groupe 3
+103,1,103.56,marché,Groupe 2
+103,1,115.77,immeuble,Groupe 2
+103,1,129.81,immeuble,Groupe 2
+103,1,142.82,piscine,Groupe 4
+103,1,150.96,voile,Groupe 3
+103,1,168.22,phare,Groupe 3
+103,1,177.8,voile,Groupe 3
+103,1,190.56,marée,Groupe 3
+103,2,15.56,branche,Groupe 4
+103,2,33.68,agenda,
+103,2,50.75,collègue,Groupe 1
+103,2,59.91,immeuble,Groupe 2
+103,2,77.67,immeuble,Groupe 2
+103,2,101.91,bus,Groupe 2
+103,2,114.88,sel,Groupe 3
+103,2,124.98,recette,Groupe 3
+103,2,135.35,tablier,Groupe 3
+103,3,19.81,marché,Groupe 1
+103,3,35.36,métro,Groupe 1
+103,3,43.79,boulangerie,Groupe 1
+103,3,66.18,métro,Groupe 1
+103,3,85.84,mousse,Groupe 2
+103,3,99.99,arbre,Groupe 2
+103,3,120.35,collègue,Groupe 4
+103,3,131.6,écureuil,Groupe 2
+103,3,142.46,maillot,Groupe 3
+103,3,152.97,maillot,Groupe 3
+103,3,164.52,dossier,Groupe 4
+103,4,20.41,maillot,Groupe 1
+103,4,38.38,piscine,
+103,4,57.14,piscine,Groupe 1
+103,4,69.1,match,Groupe 1
+103,4,90.22,vélo,Groupe 1
+103,4,108.96,arbre,Groupe 2
+103,4,126.84,branche,Groupe 2
+103,4,140.57,sentier,
+103,4,153.5,réunion,
+103,4,178.0,sentier,Groupe 2
+103,4,189.27,marché,Groupe 3
+103,5,12.34,gâteau,Groupe 1
+103,5,23.91,farine,Groupe 1
+103,5,36.18,casserole,Groupe 1
+103,5,48.51,poivre,Groupe 1
+103,5,61.71,four,Groupe 1
+103,5,70.51,cerf,Groupe 4
+103,5,85.99,pause,
+103,5,101.03,dossier,Groupe 2
+103,5,122.94,ordinateur,Groupe 2
+103,5,131.61,bus,Groupe 3
+103,5,153.9,immeuble,Groupe 3
+103,5,163.72,bus,Groupe 3
+103,5,183.81,boulangerie,Groupe 3

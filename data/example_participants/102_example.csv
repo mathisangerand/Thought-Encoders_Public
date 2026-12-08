@@ -1,0 +1,63 @@
+Participant,Serie_Index,Timing_mot,Transcription_Corrigee_Main,Clusters
+102,Entrainement,12.99,mélodie,
+102,Entrainement,36.86,piano,
+102,Entrainement,50.01,ordinateur,
+102,Entrainement,65.06,feu rouge,
+102,1,10.11,rythme,Groupe 1
+102,1,23.25,guitare,Groupe 1
+102,1,41.9,mélodie,Groupe 1
+102,1,51.02,mousse,
+102,1,65.56,arbre,
+102,1,81.19,écureuil,Groupe 2
+102,1,96.38,boulangerie,Groupe 3
+102,1,114.33,feu rouge,Groupe 3
+102,1,123.41,trottoir,Groupe 3
+102,2,10.02,casserole,Groupe 1
+102,2,34.97,four,Groupe 1
+102,2,46.34,farine,Groupe 1
+102,2,56.12,recette,Groupe 1
+102,2,74.97,poivre,Groupe 1
+102,2,97.14,rythme,Groupe 2
+102,2,114.37,piano,Groupe 2
+102,2,136.28,place,
+102,2,158.6,dossier,Groupe 4
+102,2,167.72,note,
+102,2,176.85,arbre,Groupe 3
+102,2,190.47,cerf,Groupe 3
+102,2,214.94,marché,Groupe 4
+102,2,232.69,arbre,Groupe 3
+102,3,12.92,piscine,Groupe 1
+102,3,35.3,entraînement,Groupe 1
+102,3,57.77,piscine,Groupe 1
+102,3,78.36,ballon,Groupe 1
+102,3,87.48,stade,Groupe 1
+102,3,108.61,chanson,Groupe 2
+102,3,127.51,mélodie,Groupe 2
+102,3,136.45,rythme,
+102,3,159.58,note,Groupe 2
+102,3,181.36,immeuble,Groupe 4
+102,3,197.16,branche,Groupe 4
+102,3,205.71,four,Groupe 3
+102,3,225.61,farine,Groupe 3
+102,4,18.44,cerf,Groupe 1
+102,4,39.85,écureuil,Groupe 1
+102,4,63.44,écureuil,Groupe 1
+102,4,80.26,mousse,Groupe 1
+102,4,95.82,maillot,Groupe 2
+102,4,120.08,course à pied,Groupe 2
+102,4,144.14,réunion,Groupe 4
+102,4,156.04,casserole,Groupe 3
+102,4,172.66,poivre,Groupe 3
+102,4,196.35,batterie,Groupe 4
+102,5,21.45,four,Groupe 1
+102,5,45.08,tablier,Groupe 1
+102,5,59.07,farine,Groupe 1
+102,5,72.99,gâteau,
+102,5,82.19,stade,Groupe 2
+102,5,101.39,piscine,Groupe 2
+102,5,114.37,ballon,Groupe 2
+102,5,136.98,piscine,Groupe 2
+102,5,147.19,collègue,Groupe 4
+102,5,171.53,cerf,Groupe 3
+102,5,182.66,feuille,Groupe 3
+102,5,193.32,chanson,Groupe 4

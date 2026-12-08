@@ -1,0 +1,24 @@
+# Outputs computed from real data, and private inputs
+outputs/
+data/private/
+private_experimental_items.json
+*.pkl
+cluster_matrices_*/
+
+# Model files
+*.bin
+*.vec
+
+# Python / Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+~$*
+.vscode/
+.idea/

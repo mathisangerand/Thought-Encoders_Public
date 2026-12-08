@@ -1,0 +1,66 @@
+Participant,Serie_Index,Timing_mot,Transcription_Corrigee_Main,Clusters
+101,Entrainement,14.88,note,
+101,Entrainement,39.34,vélo,
+101,Entrainement,55.92,sentier,
+101,Entrainement,74.43,trottoir,
+101,1,9.68,chanson,
+101,1,25.71,rythme,Groupe 1
+101,1,50.14,piano,Groupe 1
+101,1,59.2,chanson,Groupe 1
+101,1,79.43,trottoir,Groupe 2
+101,1,97.83,métro,Groupe 2
+101,1,117.8,place,
+101,1,129.85,boulangerie,Groupe 2
+101,1,139.4,entraînement,Groupe 3
+101,1,149.26,entraînement,Groupe 3
+101,1,171.1,stade,Groupe 3
+101,2,13.39,batterie,Groupe 1
+101,2,21.95,mélodie,Groupe 1
+101,2,31.48,concert,Groupe 1
+101,2,53.8,guitare,Groupe 1
+101,2,76.04,batterie,Groupe 1
+101,2,98.48,piscine,Groupe 2
+101,2,116.34,maillot,Groupe 2
+101,2,125.74,stade,Groupe 2
+101,2,148.11,stade,Groupe 2
+101,2,168.1,ordinateur,Groupe 3
+101,2,189.97,rapport,Groupe 3
+101,2,198.74,boulangerie,Groupe 4
+101,2,207.19,ordinateur,Groupe 3
+101,3,22.18,stade,Groupe 1
+101,3,46.51,piscine,Groupe 1
+101,3,70.44,vague,
+101,3,92.65,course à pied,
+101,3,108.06,bureau,
+101,3,127.95,concert,Groupe 2
+101,3,150.2,note,Groupe 2
+101,3,174.64,piano,
+101,3,188.46,mélodie,Groupe 2
+101,3,207.77,tablier,
+101,3,226.8,sel,Groupe 3
+101,3,244.33,recette,
+101,3,264.9,gâteau,Groupe 3
+101,4,18.03,coquillage,Groupe 1
+101,4,38.2,bateau,Groupe 1
+101,4,46.23,sable,Groupe 1
+101,4,58.02,mouette,Groupe 1
+101,4,66.56,branche,Groupe 2
+101,4,77.37,arbre,
+101,4,94.34,cerf,Groupe 2
+101,4,117.37,réunion,Groupe 3
+101,4,126.21,pause,Groupe 3
+101,4,137.41,rapport,Groupe 3
+101,5,24.14,poivre,Groupe 1
+101,5,48.81,four,Groupe 1
+101,5,58.83,casserole,Groupe 1
+101,5,78.53,sel,Groupe 1
+101,5,97.2,poivre,
+101,5,119.85,trottoir,Groupe 2
+101,5,129.8,place,Groupe 2
+101,5,138.49,métro,Groupe 2
+101,5,162.45,place,Groupe 2
+101,5,182.56,marché,Groupe 2
+101,5,205.37,coquillage,Groupe 3
+101,5,213.52,phare,Groupe 3
+101,5,233.74,coquillage,Groupe 3
+101,5,246.32,vague,Groupe 3
